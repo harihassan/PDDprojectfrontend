@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:alignmentMode="alignMargins"
+    android:columnCount="3"
+    android:useDefaultMargins="true">
+
+    <!-- 12 Earned Badges with distinct icons -->
+    <!-- Badge 1: First Test -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_checklist" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="First Test" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 2: 10 Pushups -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_muscle" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Strength" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 3: Early Bird -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_sun" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Early Bird" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 4: Goal Getter -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_target" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Goal Getter" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 5: Speedster -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_runner" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Speedster" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 6: Agility -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_agility" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Agility" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 7: Stamina -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_endurance" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Stamina" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 8: Fire -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_fire" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="7 Day Streak" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 9: Accuracy -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_accuracy" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Accuracy" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 10: Award -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_award" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Champion" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 11: Medal -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_medal" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Elite" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Badge 12: Chart -->
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:gravity="center" android:orientation="vertical" android:padding="8dp">
+        <RelativeLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/badge_bg_light_orange">
+            <ImageView android:layout_width="32dp" android:layout_height="32dp" android:layout_centerInParent="true" android:src="@drawable/ic_chart" />
+        </RelativeLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Data Expert" android:textSize="11sp" android:textColor="#111827" android:gravity="center" />
+    </LinearLayout>
+
+</GridLayout>

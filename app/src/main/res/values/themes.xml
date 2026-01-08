@@ -1,0 +1,21 @@
+<resources>
+
+    <style name="Theme.TalentTrackAI"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/orange_primary</item>
+        <item name="colorPrimaryVariant">#E66A00</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Global Fade Transitions -->
+        <item name="android:windowAnimationStyle">@style/ActivityFadeAnimation</item>
+    </style>
+
+    <style name="ActivityFadeAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/fade_out</item>
+    </style>
+
+</resources>

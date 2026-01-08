@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.yourname.harihassan">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+
+    <application
+        android:name=".TalentTrackApp"
+        android:allowBackup="true"
+        android:label="Talent Track AI"
+        android:theme="@style/Theme.TalentTrackAI"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".OnboardingOneActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".OnboardingTwoActivity" />
+        <activity android:name=".OnboardingThreeActivity" />
+        <activity android:name=".OnboardingFourActivity" />
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".ResetPasswordActivity" />
+        <activity android:name=".MainActivity" />
+        <activity android:name=".CreateProfileActivity" />
+        <activity android:name=".HomeActivity" />
+        <activity android:name=".PoseDetectionActivity" android:exported="false" />
+        <activity android:name=".AchievementsActivity" android:exported="false" />
+        <activity android:name=".LeaderboardActivity" android:exported="false" />
+        <activity android:name=".HistoryActivity" android:exported="false" />
+        <activity android:name=".ProfileActivity" android:exported="false" />
+        <activity android:name=".EditProfileActivity" android:exported="false" />
+        <activity android:name=".NotificationActivity" android:exported="false" />
+        <activity android:name=".AnalysisResultsActivity" android:exported="false" />
+        <activity 
+            android:name=".VideoProcessingActivity" 
+            android:exported="true" />
+        <activity android:name=".PerformanceSummaryActivity" android:exported="false" />
+        <activity android:name=".VideoAnalysisActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".ReportDownloadActivity" android:exported="false" />
+        <activity android:name=".HelpSupportActivity" android:exported="false" />
+        <activity android:name=".PrivacyPolicyActivity" android:exported="false" />
+        <activity android:name=".ActivityCalendarActivity" android:exported="false" />
+        <activity android:name=".AllBadgesActivity" android:exported="false" />
+        <activity
+            android:name=".TaskInstructionsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".StartTestActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+    </application>
+</manifest>

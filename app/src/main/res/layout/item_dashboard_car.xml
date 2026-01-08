@@ -1,0 +1,23 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="160dp"
+    android:layout_columnWeight="1"
+    android:background="@drawable/card_bg"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_rocket"/>
+
+    <TextView
+        android:text="Start Test"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:text="Take a new quiz"
+        android:textColor="#6B7280"/>
+</LinearLayout>

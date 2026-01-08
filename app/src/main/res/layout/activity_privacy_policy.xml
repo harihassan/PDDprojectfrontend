@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:fitsSystemWindows="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_back_arrow"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Privacy Policy"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#111827"
+            android:layout_centerInParent="true" />
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="#374151"
+            android:lineSpacingExtra="4dp"
+            android:text="Last updated: December 2023\n\n1. Introduction\nWelcome to Talent Track AI. We respect your privacy and are committed to protecting your personal data.\n\n2. Data We Collect\nWe collect information you provide directly to us, such as your name, email address, and profile analysis data. We also collect video data solely for the purpose of pose analysis.\n\n3. How We Use Your Data\nYour data is used to provide accurate performance analytics and improve our AI models. We do not sell your personal data to third parties.\n\n4. Video Processing\nVideos uploaded for analysis are processed securely. We retain performance metrics but do not permanently store raw video footage unless explicitly authorized.\n\n5. Your Rights\nYou have the right to access, correct, or delete your personal data. You can manage these settings within the app or contact support.\n\n6. Contact Us\nIf you have any questions about this Privacy Policy, please contact us at privacy@talenttrack.ai." />
+    </ScrollView>
+</LinearLayout>

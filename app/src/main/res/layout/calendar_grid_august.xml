@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Week 1: Empty, Empty, Empty, Empty, 1, 2, 3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" />
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" />
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" />
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" />
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="1" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="2" android:textColor="#111827" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_orange" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="3" android:textColor="#111827" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_orange" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Week 2: 4-10 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="4" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="5" android:textColor="#111827" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_blue" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="6" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="7" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="8" android:textColor="#111827" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_orange" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="9" android:textColor="#FF7A00" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_orange" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="10" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Week 3: 11-17 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="11" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="12" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="13" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="14" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="15" android:textColor="#FF7A00" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_orange" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="16" android:textColor="#FF7A00" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_orange" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="17" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Week 4: 18-24 (18 is selected) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <View android:layout_width="36dp" android:layout_height="36dp" android:layout_gravity="center" android:background="@drawable/circle_selected_day" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="18" android:textColor="#FF7A00" android:textSize="14sp" android:textStyle="bold" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="2dp" android:orientation="horizontal">
+                <View android:layout_width="5dp" android:layout_height="5dp" android:background="@drawable/circle_blue" />
+                <View android:layout_width="5dp" android:layout_height="5dp" android:layout_marginStart="2dp" android:background="@drawable/circle_orange" />
+            </LinearLayout>
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="19" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="20" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="21" android:textColor="#111827" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_blue" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="22" android:textColor="#FF7A00" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_orange" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="23" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="24" android:textColor="#111827" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_blue" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Week 5: 25-31 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="25" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="26" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="27" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="28" android:textColor="#111827" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_orange" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="29" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="30" android:textColor="#FF7A00" android:textSize="14sp" />
+            <View android:layout_width="6dp" android:layout_height="6dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp" android:background="@drawable/circle_blue" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="31" android:textColor="#111827" android:textSize="14sp" />
+        </FrameLayout>
+    </LinearLayout>
+
+</LinearLayout>

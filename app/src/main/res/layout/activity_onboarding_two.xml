@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#FFFFFF">
+
+    <!-- ✅ SKIP (TRANSPARENT) -->
+    <TextView
+        android:id="@+id/skipText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Skip"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#7A7A7A"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="22dp"
+        android:background="@android:color/transparent"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless" />
+
+
+
+    <LinearLayout
+        android:id="@+id/imageCard"
+        android:layout_width="match_parent"
+        android:layout_height="330dp"
+        android:layout_marginTop="110dp"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:background="@drawable/white_card_bg"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clipToOutline="true">
+
+        <ImageView
+            android:id="@+id/mainImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/onboarding_run" />
+    </LinearLayout>
+
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Record your performance easily"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:layout_below="@id/imageCard"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="28dp" />
+
+    <!-- Subtitle -->
+    <TextView
+        android:id="@+id/subText"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:text="Capture every movement with precision using our advanced AI camera technology."
+        android:textSize="15sp"
+        android:textColor="#7B7B7B"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:layout_below="@id/titleText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp" />
+
+    <!-- Page Indicators -->
+    <LinearLayout
+        android:id="@+id/dotsLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_below="@id/subText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp">
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/dot_active"
+            android:layout_marginEnd="6dp" />
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/dot_inactive"
+            android:layout_marginEnd="6dp" />
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/dot_inactive" />
+    </LinearLayout>
+
+    <!-- Next Button -->
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="Next"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:background="@drawable/button_orange_round"
+        android:layout_margin="22dp"
+        android:layout_alignParentBottom="true" />
+
+</RelativeLayout>

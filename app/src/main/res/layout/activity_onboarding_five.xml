@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#FFFFFF">
+
+    <!-- Skip Button -->
+    <TextView
+        android:id="@+id/skipText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Skip"
+        android:textColor="#7B7B7B"
+        android:textSize="16sp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="18dp"/>
+
+    <!-- Center Content Wrapper -->
+    <LinearLayout
+        android:id="@+id/centerBlock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_centerInParent="true">
+
+        <!-- Image -->
+
+        <!-- Title -->
+        <ImageView
+            android:id="@+id/mainGraph"
+            android:layout_width="260dp"
+            android:layout_height="260dp"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_onboarding1" />
+
+        <TextView
+            android:id="@+id/onboardingTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Analyze Your Performance"
+            android:textSize="24sp"
+            android:textColor="#000"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"/>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/onboardingDesc"
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:text="Upload your training videos and let AI break down your form, angles and movement efficiency."
+            android:textColor="#7B7B7B"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Dots -->
+        <LinearLayout
+            android:id="@+id/dotsLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+    </LinearLayout>
+
+    <!-- Continue Button -->
+    <Button
+        android:id="@+id/continueButton"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="Continue"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:background="#FF7A00"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="20dp"/>
+</RelativeLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background Ring (Segmented) -->
+    <item>
+        <rotate
+            android:fromDegrees="0"
+            android:toDegrees="360"
+            android:pivotX="50%"
+            android:pivotY="50%">
+            <shape
+                android:shape="ring"
+                android:thicknessRatio="12"
+                android:useLevel="false">
+                <solid android:color="#F3F4F6" />
+            </shape>
+        </rotate>
+    </item>
+
+    <!-- Progress Ring (Segmented Effect) -->
+    <item android:id="@android:id/progress">
+        <rotate
+            android:fromDegrees="270"
+            android:toDegrees="270"
+            android:pivotX="50%"
+            android:pivotY="50%">
+            <shape
+                android:shape="ring"
+                android:thicknessRatio="10"
+                android:useLevel="true">
+                <!-- Using a gradient to simulate segments or just a solid color -->
+                <solid android:color="#FF7A00" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

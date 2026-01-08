@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#FFFFFF">
+
+    <!-- LARGE WHITE ANALYTICS CARD -->
+    <LinearLayout
+        android:id="@+id/analyticsCard"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:orientation="vertical"
+        android:background="@drawable/rounded_white_card_big">
+
+        <!-- Top Row: WEEKLY PROGRESS + Trending tag -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/progressLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="WEEKLY PROGRESS"
+                android:textColor="#A0A0A0"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/trendingTag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trending"
+                android:textColor="#FF7A00"
+                android:textSize="14sp"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="5dp"
+                android:paddingBottom="5dp"
+                android:layout_alignParentEnd="true"
+                android:background="@drawable/tag_orange_round" />
+        </RelativeLayout>
+
+        <!-- +24% NUMBER -->
+        <TextView
+            android:id="@+id/progressValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+24%"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="-5dp"
+            android:textColor="#000000" />
+
+        <!-- Graph image -->
+        <ImageView
+            android:id="@+id/graphImage"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:src="@drawable/onboarding_graph"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="30dp" />
+    </LinearLayout>
+
+
+    <!-- TITLE -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Track Your\nImprovement"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:textSize="28sp"
+        android:gravity="center"
+        android:layout_below="@id/analyticsCard"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp" />
+
+    <!-- SUBTITLE -->
+    <TextView
+        android:id="@+id/subText"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:text="Monitor your daily activities and see how you progress over time with detailed analytics and insights."
+        android:textColor="#7B7B7B"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:layout_below="@id/titleText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp" />
+
+    <!-- DOT INDICATORS -->
+    <LinearLayout
+        android:id="@+id/dotsLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_below="@id/subText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="35dp">
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/dot_inactive"
+            android:layout_marginEnd="8dp" />
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/dot_inactive"
+            android:layout_marginEnd="8dp" />
+
+        <View
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/dot_active" />
+    </LinearLayout>
+
+    <!-- BUTTON -->
+    <Button
+        android:id="@+id/btnGetStarted"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="Get Started"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:background="@drawable/button_orange_round"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="22dp" />
+
+</RelativeLayout>

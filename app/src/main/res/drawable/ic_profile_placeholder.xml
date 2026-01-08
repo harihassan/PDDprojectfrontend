@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Light circular background -->
+    <path
+        android:fillColor="#F2F3F5"
+        android:pathData="M60,0
+                          a60,60 0 1,0 0.01,0 z"/>
+
+    <!-- Camera icon -->
+    <path
+        android:fillColor="#A0A1A5"
+        android:pathData="M78,48h-6l-2,-4h-20l-2,4h-6c-2.2,0 -4,1.8 -4,4v22c0,2.2 1.8,4 4,4h36c2.2,0 4,-1.8 4,-4v-22c0,-2.2 -1.8,-4 -4,-4z
+                          M60,72a10,10 0 1,1 0,-20 10,10 0 0,1 0,20z" />
+</vector>
